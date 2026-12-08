@@ -167,7 +167,15 @@ behaviors:
 
 <img width="603" height="398" alt="Screenshot 2026-12-04 090959" src="https://github.com/user-attachments/assets/4e9fb2f6-10fe-4e23-89a2-40745c48606b" />
 
-<img width="892" height="630" alt="Screenshot 2026-12-04 082206" src="https://github.com/user-attachments/assets/1a637cbb-50f3-409b-a452-225f6f348a97" />
+<img width="726" height="507" alt="WhatsApp Image 2026-12-07 at 7 04 43 PM" src="https://github.com/user-attachments/assets/eadb3cce-5e44-4b5d-9184-b03be0e76242" />
+
+<img width="1453" height="478" alt="WhatsApp Image 2026-12-07 at 7 04 44 PM" src="https://github.com/user-attachments/assets/e4a8078f-913a-4940-8c2e-673eacd12871" />
+
+<img width="1453" height="497" alt="WhatsApp Image 2026-12-07 at 7 04 44 P" src="https://github.com/user-attachments/assets/a2ee2a74-3415-4e6a-ac94-6796357bef61" />
+
+<img width="1450" height="511" alt="WhatsApp Image 2026-12-07 at 7 04 45 PM" src="https://github.com/user-attachments/assets/68fba072-49ad-480d-b0de-ed111f3185d9" />
+
+<img width="1446" height="528" alt="WhatsApp Image 2026-12-07 at 7 04 45 P" src="https://github.com/user-attachments/assets/7182f023-ac5b-4575-9eb7-b6eef525e2ab" />
 
 
 
